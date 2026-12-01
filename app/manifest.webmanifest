@@ -1,0 +1,23 @@
+{
+  "name": "Braccio CAM",
+  "short_name": "Braccio",
+  "description": "CNC design and CAM for the Shapeoko",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EFE4D2",
+  "theme_color": "#2A211B",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "file_handlers": [
+    {
+      "action": "./",
+      "accept": { "application/x-braccio": [".braccio"] }
+    }
+  ],
+  "launch_handler": { "client_mode": "focus-existing" }
+}
