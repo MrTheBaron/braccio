@@ -1,65 +1,47 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Braccio CNC CAM</title>
-<meta name="description" content="Braccio is a 2.5D CNC design and CAM app for Shapeoko and GRBL routers: draw, add toolpaths, preview in 3D and export G-code.">
-<meta property="og:title" content="Braccio CNC CAM">
-<meta property="og:description" content="Braccio is a 2.5D CNC design and CAM app for Shapeoko and GRBL routers: draw, add toolpaths, preview in 3D and export G-code.">
+<title>Braccio</title>
 <link rel="icon" href="assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="https://mrthebaron.github.io/">MRTHEBARON</a><nav class="nav" aria-label="Site"><a href="https://mrthebaron.github.io/">Home</a><a href="./" aria-current="page">Braccio</a></nav></div></header>
-<div class="ruler" aria-hidden="true"></div>
-<main>
-<div class="wrap hero">
-  <div class="split">
-    <div>
-      <div class="eyebrow">CNC design + CAM</div>
-      <h1>Braccio</h1>
-      <p class="lede">Draw a part, add profile, pocket and V-carve toolpaths, watch the job play back in 3D, and export G-code for your Shapeoko.</p>
-      <p class="note">A braccio was the Florentine unit of length, one arm long, about 584 mm.</p>
-      <div class="btns">
-        <a class="btn primary" href="app/">Open Braccio</a>
-        <a class="btn" href="#features">What it does</a>
-      </div>
-    </div>
-    <figure class="shot"><img src="assets/braccio-3d.jpg" width="1800" height="1125" alt="Braccio's 3D view showing a rose corbel shelf carved from a board, with two corbels, a shelf top and a back rail."></figure>
-  </div>
-</div>
 
-<section id="features"><div class="wrap">
-  <h2>Everything a shelf job needs</h2>
-  <p class="lede">Built around a real project: two rose corbels, a shelf top and a back rail cut from one board.</p>
-  <ul class="feature-list" style="margin-top:28px">
-    <li><b>Draw and import</b><span>Rectangles, circles, paths and text, plus SVG, DXF and image import. Fillets and dogbones.</span></li>
-    <li><b>Toolpaths</b><span>Profile with tabs and ramps, pockets, V-carve, drilling, chamfers, inlays and finishing passes.</span></li>
-    <li><b>3D carving</b><span>STL roughing and finishing with ball nose bits, plus raster pockets and rest machining.</span></li>
-    <li><b>Nest and align</b><span>Pack parts onto the stock, arrays, layers, groups and a measure tool.</span></li>
-    <li><b>See it before you cut</b><span>Cut preview, a 3D view and Play job, so mistakes show up on screen instead of in the wood.</span></li>
-    <li><b>GRBL G-code</b><span>Inch or mm, G2/G3 arcs, M0 or M6 tool changes, with a bit library and feeds and speeds.</span></li>
-  </ul>
-</div></section>
+<p><a href="https://mrthebaron.github.io/">Home</a></p>
 
-<section><div class="wrap">
-  <figure class="shot"><img src="assets/braccio-design.jpg" width="1800" height="1125" alt="Braccio's design screen with the rose corbel shelf parts laid out on a 24 by 12 inch board and toolpaths around each part." loading="lazy"></figure>
-  <figcaption>The design screen with the rose corbel shelf example: stock setup, nesting and layers on the right, toolpaths outlined around each part.</figcaption>
-</div></section>
+<h1>Braccio</h1>
 
-<section id="get"><div class="wrap">
-  <h2>Get Braccio</h2>
-  <div class="grid" style="margin-top:20px">
-    <div class="card"><h3>In the browser</h3><p>Runs in any modern browser with nothing to install. It works offline after the first visit, and Chrome or Edge can install it as an app.</p><p><a class="btn primary" href="app/">Open Braccio</a></p></div>
-    <div class="card"><h3>Windows</h3><p>A desktop app that saves <code>.braccio</code> project files and writes G-code straight to disk.</p><!-- TODO(Jordan): link the Windows installer once releases are public. -->
-    <p class="note">Coming soon.</p></div>
-  </div>
-</div></section>
-</main>
-<footer class="foot"><div class="wrap"><span>Designed in Utah. Cut on a Shapeoko.</span><a href="https://github.com/MrTheBaron">GitHub</a></div></footer>
+<p>CNC design and CAM software for the Shapeoko (GRBL).</p>
+
+<p><a href="app/"><b>Open Braccio</b></a></p>
+
+<h2>Opening it</h2>
+
+<ul>
+<li>Runs in the browser. Nothing to install.</li>
+<li>Works offline after the first visit.</li>
+<li>In Chrome or Edge, click <b>Install app</b> to get it as a desktop window.</li>
+<li>Projects are saved in the browser. Use <b>Save project</b> to keep a file.</li>
+</ul>
+
+<h2>Basic workflow</h2>
+
+<ol>
+<li><b>Stock.</b> On the Design tab, set units (inch or mm), stock width, height and thickness. X0 Y0 is the lower-left corner of the stock. Z0 is the top surface.</li>
+<li><b>Draw.</b> Use Rectangle (R), Circle (C), Text (T), or <b>Import</b> an SVG or DXF.</li>
+<li><b>Toolpaths.</b> Select shapes, open the Toolpaths tab, and add a Profile, Pocket, V-carve or Drill. Pick a bit and set the depth.</li>
+<li><b>Preview.</b> Turn on <b>Cut preview</b>, or use <b>Play job</b> to watch it cut in 3D. Fix anything that looks wrong.</li>
+<li><b>Export.</b> Click <b>Save G-code</b>.</li>
+<li><b>Cut.</b> Clamp the stock. Zero X and Y on the lower-left corner and Z on the top surface. Load the G-code in your sender (Carbide Motion, UGS, etc.) and run it.</li>
+</ol>
+
+<h2>Keys</h2>
+
+<ul>
+<li>V select, R rectangle, C circle, T text, M measure, F fit, S snap</li>
+<li>Ctrl+Z undo, Ctrl+Shift+Z redo, Ctrl+S save</li>
+</ul>
+
 </body>
 </html>
